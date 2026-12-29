@@ -1,0 +1,33 @@
+{
+  "name": "حصر وفحص مركبات مدينة دنقلا",
+  "short_name": "مركبات دنقلا",
+  "description": "تطبيق جوال لحصر السيارات والبحث الفوري باللوحة أو اسم المالك عند نقاط التفتيش في مدينة دنقلا، الولاية الشمالية، السودان.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F7F6",
+  "theme_color": "#0F766E",
+  "categories": ["utilities", "productivity", "navigation"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
